@@ -1,3 +1,5 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/noykeren124-source/sleep-stress-gpa-analysis/blob/main/notebooks/01_reproduce.ipynb)
+
 # Sleep–Stress–GPA: Reproducible Analysis (User Dataset)
 
 This repository reproduces **all** analyses from the student's report on sleep, stress, and academic performance using the provided dataset: `student_insomnia_numeric_shortnames.csv`.
